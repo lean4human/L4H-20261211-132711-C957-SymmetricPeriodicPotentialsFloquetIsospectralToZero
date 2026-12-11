@@ -9,5 +9,37 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-132711-C957-SymmetricPeriodicPotentialsFloquetIsospectralToZero",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer $q>3$, there exists a nonzero complex-valued $q\\mathbb{Z}$-periodic potential $V$ satisfying $V(j)=V(q+1-j)$ for every $1\\le j\\le q$, such that $\\Delta+V$ and $\\Delta$ are Floquet isospectral.",
+          "title": "Reflection-Symmetric Periodic Potentials Floquet Isospectral to Zero",
+          "value": "The conjecture asks whether reflection symmetry is compatible with nonzero complex potentials having the free Floquet spectra at every period greater than three. The odd periods are the case left open in the source."
+        },
+        "zh": {
+          "statement": "对每个整数 $q>3$，都存在非零的复值 $q\\mathbb{Z}$ 周期势 $V$，使得对每个 $1\\le j\\le q$ 都有 $V(j)=V(q+1-j)$，并且 $\\Delta+V$ 与 $\\Delta$ 弗洛凯等谱。",
+          "title": "与零势弗洛凯等谱的反射对称周期势",
+          "value": "这一猜想询问，是否在每个大于三的周期上都能找到反射对称的非零复势，使其弗洛凯谱与零势完全相同。原文留下了奇周期情形。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Matthew Faust",
+          "Leo Friedman",
+          "Gavin O’Malley",
+          "Rolando Ramos",
+          "Aaryan Sharma"
+        ],
+        "locator": "Section Four, Conjecture Two, page nine, in the first arXiv version",
+        "path": "README.md",
+        "prior_credit": "Matthew Faust, Leo Friedman, Gavin O’Malley, Rolando Ramos, and Aaryan Sharma posed the conjecture and proved the even-period case by a cyclic shift of a potential constructed by Faust, Liu, Matos, Robinson, Plute, Tao, Tran, and Zhuang.",
+        "revision": "67f0426b2510bc6f68e24425e0f842849b8f157f",
+        "sha256": "7811a7987e36630379ec3547ca096a5790fb48c3539d2f50b7ee2134022d37ab"
+      },
+      "state": "preparing",
+      "target_digest": "788f67dbc611c941d63c1323d2c363be52ef057e564d27c48b29843630cf045b"
+    }
+  }
 }
